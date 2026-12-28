@@ -1,0 +1,65 @@
+/* ─── 知识图谱路径卡片 ─── */
+.kg-path-card {
+  margin-bottom: 12px;
+}
+
+.kg-heatmap-chain {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 4px 0;
+}
+
+.kg-chain-arrow {
+  display: flex;
+  justify-content: center;
+  padding: 4px 0;
+  font-size: 18px;
+}
+
+.kg-chain-node {
+  border: 1px solid #e8e8e8;
+  border-radius: 10px;
+  padding: 10px 14px;
+  cursor: default;
+  transition: all 0.2s;
+}
+
+.kg-node-clickable {
+  cursor: pointer;
+}
+
+.kg-node-clickable:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.kg-node-target {
+  border: 2px solid #5a9e8e;
+  box-shadow: 0 2px 8px rgba(90, 158, 142, 0.2);
+}
+
+.kg-node-header {
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  color: #25584b;
+  font-size: 14px;
+}
+
+.kg-node-name {
+  flex: 1;
+}
+
+.kg-node-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.kg-difficulty {
+  color: #faad14;
+  font-size: 12px;
+  letter-spacing: 1px;
+}

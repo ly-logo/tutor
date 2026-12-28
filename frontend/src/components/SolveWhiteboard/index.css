@@ -1,0 +1,91 @@
+/* ─── 交互式解题白板 ─── */
+.solve-whiteboard {
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.wb-steps {
+  padding: 12px 16px 0;
+}
+
+.wb-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 16px;
+  background: #faf8f4;
+  border-bottom: 1px solid #f0f0f0;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.wb-tool-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.color-picker {
+  width: 28px;
+  height: 28px;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 2px;
+}
+
+.size-picker {
+  width: 80px;
+}
+
+.wb-canvas-wrap {
+  position: relative;
+  background: #fefdfa;
+}
+
+.wb-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: crosshair;
+  touch-action: none;
+}
+
+.wb-step-list {
+  padding: 8px 16px;
+}
+
+.wb-step-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  margin-bottom: 6px;
+  border-radius: 8px;
+  background: #faf8f4;
+  border-left: 3px solid #d9d9d9;
+  font-size: 13px;
+}
+
+.wb-step-item.correct {
+  border-left-color: #52c41a;
+  background: #f6ffed;
+}
+
+.wb-step-item.wrong {
+  border-left-color: #ff4d4f;
+  background: #fff2f0;
+}
+
+.step-index {
+  font-weight: 600;
+  color: #5a9e8e;
+  min-width: 28px;
+}
+
+.step-feedback {
+  color: #666;
+  font-size: 12px;
+  margin-left: auto;
+}
